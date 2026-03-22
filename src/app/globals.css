@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+@theme {
+  /* Warm neutral palette — no pure black, no oversaturated accents */
+  --color-stone-950: #1c1917;
+  --color-stone-900: #292524;
+  --color-stone-800: #44403c;
+  --color-stone-700: #57534e;
+  --color-stone-600: #78716c;
+  --color-stone-500: #a8a29e;
+  --color-stone-400: #d6d3d1;
+  --color-stone-300: #e7e5e4;
+  --color-stone-200: #f5f5f4;
+  --color-stone-100: #fafaf9;
+  --color-stone-50: #fdfcfb;
+
+  /* Single accent: warm amber — earthy, suits Chilean raisins */
+  --color-amber-700: #b45309;
+  --color-amber-600: #d97706;
+  --color-amber-500: #f59e0b;
+  --color-amber-100: #fef3c7;
+  --color-amber-50: #fffbeb;
+
+  /* Functional only */
+  --color-emerald-600: #059669;
+  --color-emerald-50: #ecfdf5;
+  --color-rose-600: #e11d48;
+  --color-rose-50: #fff1f2;
+
+  /* Canvas */
+  --color-canvas: #faf9f7;
+  --color-surface: #ffffff;
+}
