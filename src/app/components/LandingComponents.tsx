@@ -239,8 +239,6 @@ export const Hero = () => {
                     className="w-full aspect-[4/3] md:aspect-[3/4] object-cover"
                   />
                 </div>
-                {/* Accent line */}
-                <div className="absolute -bottom-3 -left-3 w-24 h-1 bg-amber-600" />
               </div>
             </Reveal>
           </div>
@@ -431,7 +429,7 @@ export const ProductCard = ({
    ───────────────────────────────────────────── */
 export const QualitySection = () => {
   return (
-    <section id="quality" className="py-28 md:py-36 bg-white">
+    <section id="quality" className="py-16 md:py-24 bg-white">
       <div className="mx-auto max-w-6xl px-6">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-12 items-start">
           {/* Left label */}
@@ -724,14 +722,8 @@ export const Footer = () => {
         </div>
 
         {/* Bottom bar */}
-        <div className="pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-4 font-['DM_Sans'] text-[11px] text-stone-600 tracking-wide">
+        <div className="pt-8 border-t border-white/5 flex justify-center items-center font-['DM_Sans'] text-[11px] text-stone-600 tracking-wide">
           <p>2026 Calbu Frutamerica. All rights reserved.</p>
-          <div className="flex flex-wrap justify-center gap-x-6 gap-y-2">
-            <span>Product of Chile</span>
-            <span>BRCGS Certified</span>
-            <a href="#" className="hover:text-stone-400 transition-colors duration-300 py-1">Privacy Policy</a>
-            <a href="#" className="hover:text-stone-400 transition-colors duration-300 py-1">Terms</a>
-          </div>
         </div>
       </div>
     </footer>

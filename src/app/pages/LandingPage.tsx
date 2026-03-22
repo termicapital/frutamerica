@@ -20,7 +20,7 @@ export function LandingPage() {
         <Hero />
 
         {/* Products — generous whitespace, asymmetric label + grid */}
-        <section id="products" className="py-28 md:py-36 bg-white">
+        <section id="products" className="pt-28 pb-16 md:pt-36 md:pb-20 bg-white">
           <div className="mx-auto max-w-6xl px-6">
             <div className="grid grid-cols-1 md:grid-cols-12 gap-12 mb-16">
               <div className="md:col-span-4">
