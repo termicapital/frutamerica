@@ -404,6 +404,14 @@ export const ProductCard = ({
           {/* Actions */}
           <div className="mt-8 flex flex-col gap-3">
             <a
+              href={type === 'Dark' ? '/flame-seedless-raisins-spec.pdf' : '/golden-raisins-spec.pdf'}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group w-full py-3.5 border border-stone-200 text-stone-600 font-['DM_Sans'] font-semibold text-sm flex items-center justify-center gap-2 hover:border-stone-400 hover:text-stone-900 active:scale-[0.98] transition-all duration-500 ease-[cubic-bezier(0.32,0.72,0,1)]"
+            >
+              <DownloadSimple className="w-4 h-4 opacity-50 group-hover:translate-y-0.5 transition-transform duration-300" weight="bold" /> Download Product Specification
+            </a>
+            <a
               href="/brc-certificate.pdf"
               target="_blank"
               rel="noopener noreferrer"
@@ -487,6 +495,55 @@ export const QualitySection = () => {
                           <ArrowRight className="w-3.5 h-3.5" weight="bold" />
                         </span>
                       </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </Reveal>
+
+            {/* Product Specifications */}
+            <Reveal delay={0.2}>
+              <div className="mt-6 bg-stone-50/50 ring-1 ring-black/[0.04] p-0 sm:p-1.5" style={{ borderRadius: '1.25rem' }}>
+                <div className="bg-white border border-stone-100 p-5 sm:p-8 md:p-10" style={{ borderRadius: 'calc(1.25rem - 0.375rem)' }}>
+                  <div className="flex flex-col md:flex-row items-start gap-8">
+                    <div className="w-20 h-20 bg-stone-50 flex items-center justify-center shrink-0" style={{ borderRadius: '1rem' }}>
+                      <Package className="w-10 h-10 text-stone-400" weight="duotone" />
+                    </div>
+                    <div className="flex-1">
+                      <h3 className="font-['Outfit'] text-xl font-600 text-stone-900 mb-2">
+                        Product Specifications
+                      </h3>
+                      <p className="font-['DM_Sans'] text-sm text-stone-500 mb-6">
+                        Detailed technical specifications for our raisin products — organoleptic, physical, chemical, and microbiological parameters.
+                      </p>
+                      <div className="flex flex-col sm:flex-row gap-3">
+                        <a
+                          href="/flame-seedless-raisins-spec.pdf"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="group inline-flex items-center gap-3 pl-6 pr-4 py-3 border border-stone-200 text-stone-700 font-['DM_Sans'] font-semibold text-sm tracking-wide hover:border-stone-400 hover:text-stone-900 active:scale-[0.97] transition-all duration-500 ease-[cubic-bezier(0.32,0.72,0,1)]"
+                          style={{ borderRadius: '1.5rem' }}
+                        >
+                          <DownloadSimple className="w-4 h-4 opacity-60" weight="bold" />
+                          Dark Raisins Spec
+                          <span className="w-7 h-7 rounded-full bg-stone-100 flex items-center justify-center group-hover:translate-x-0.5 group-hover:scale-105 transition-all duration-300 ease-[cubic-bezier(0.32,0.72,0,1)]">
+                            <ArrowRight className="w-3.5 h-3.5" weight="bold" />
+                          </span>
+                        </a>
+                        <a
+                          href="/golden-raisins-spec.pdf"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="group inline-flex items-center gap-3 pl-6 pr-4 py-3 border border-stone-200 text-stone-700 font-['DM_Sans'] font-semibold text-sm tracking-wide hover:border-stone-400 hover:text-stone-900 active:scale-[0.97] transition-all duration-500 ease-[cubic-bezier(0.32,0.72,0,1)]"
+                          style={{ borderRadius: '1.5rem' }}
+                        >
+                          <DownloadSimple className="w-4 h-4 opacity-60" weight="bold" />
+                          Golden Raisins Spec
+                          <span className="w-7 h-7 rounded-full bg-stone-100 flex items-center justify-center group-hover:translate-x-0.5 group-hover:scale-105 transition-all duration-300 ease-[cubic-bezier(0.32,0.72,0,1)]">
+                            <ArrowRight className="w-3.5 h-3.5" weight="bold" />
+                          </span>
+                        </a>
+                      </div>
                     </div>
                   </div>
                 </div>
